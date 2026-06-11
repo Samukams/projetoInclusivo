@@ -1,0 +1,505 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#e9eef3;
+    min-height:100vh;
+}
+
+/* LOGIN */
+
+.login{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #2563eb
+    );
+
+    z-index:9999;
+}
+
+.login-box{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.login-box h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.login-box p{
+
+    color:#555;
+
+    margin-bottom:15px;
+
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+}
+
+/* CONTAINER */
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:20px;
+
+}
+
+.hero{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+}
+
+.descricao{
+
+    font-size:18px;
+
+    color:#555;
+
+    margin-bottom:25px;
+
+}
+
+#boasVindas{
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+    font-size:20px;
+
+}
+
+/* CARDS */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.card{
+
+    width:220px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.12);
+
+}
+
+.card:hover{
+
+    transform:
+    translateY(-8px);
+
+}
+
+.card.selecionado{
+
+    border:3px solid #1976d2;
+
+}
+
+.emoji{
+
+    font-size:50px;
+
+    margin-bottom:10px;
+
+}
+
+.card h3{
+
+    margin-bottom:10px;
+
+}
+
+/* BOTÕES */
+
+button{
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#1976d2;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    margin:5px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* INFO */
+
+.info{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    margin:25px 0;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+/* TABULEIRO */
+
+.tabuleiro{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,120px);
+
+    gap:12px;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+/* CARTAS */
+
+.carta{
+
+    width:120px;
+
+    height:120px;
+
+    background:#3498db;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+    color:transparent;
+
+    transition:.4s;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+}
+
+.carta:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.carta.virada{
+
+    background:white;
+
+    color:black;
+
+}
+
+.acertou{
+
+    background:#4caf50 !important;
+
+    cursor:default;
+
+}
+
+/* VITÓRIA */
+
+.vitoria{
+
+    margin-top:25px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#2e7d32;
+
+    text-align:center;
+
+}
+
+/* RANKING */
+
+.ranking{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+}
+
+.ranking h2{
+
+    margin-bottom:10px;
+
+}
+
+.ranking ul{
+
+    list-style:none;
+
+}
+
+.ranking li{
+
+    padding:8px;
+
+    font-size:18px;
+
+}
+
+/* TEMA ESCURO */
+
+.dark{
+
+    background:#121212;
+
+    color:white;
+
+}
+
+.dark .card{
+
+    background:#1e1e1e;
+
+    color:white;
+
+}
+
+.dark .ranking{
+
+    background:#1e1e1e;
+
+}
+
+.dark .descricao{
+
+    color:#ccc;
+
+}
+
+.dark h1{
+
+    color:white;
+
+}
+
+.dark .carta.virada{
+
+    color:black;
+
+}
+
+/* MODO TEA */
+
+.tea .carta{
+
+    background:#5aa9e6;
+
+}
+
+/* MODO IDOSO */
+
+.idoso .tabuleiro{
+
+    grid-template-columns:
+    repeat(4,160px);
+
+    gap:18px;
+
+}
+
+.idoso .carta{
+
+    width:140px;
+
+    height:140px;
+
+    font-size:60px;
+
+}
+
+/* MODO MOTORA */
+
+.motora .tabuleiro{
+
+    grid-template-columns:
+    repeat(4,170px);
+
+    gap:20px;
+
+}
+
+.motora .carta{
+
+    width:150px;
+
+    height:150px;
+
+    font-size:65px;
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .cards{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .tabuleiro{
+
+        grid-template-columns:
+        repeat(4,80px);
+
+    }
+
+    .carta{
+
+        width:80px;
+
+        height:80px;
+
+        font-size:35px;
+
+    }
+
+    .info{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+    .motora .tabuleiro,
+    .idoso .tabuleiro{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}

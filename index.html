@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memória Inclusiva</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="login" class="login">
+
+    <div class="login-box">
+
+        <h1>🧠 Memória Inclusiva</h1>
+
+        <p>Digite seu nome para começar</p>
+
+        <input
+        type="text"
+        id="nomeJogador"
+        placeholder="Seu nome">
+
+        <button onclick="entrar()">
+            Entrar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- CONTEÚDO -->
+
+<div
+class="container"
+id="conteudo"
+style="display:none;">
+
+    <!-- HERO -->
+
+    <div class="hero" id="hero">
+
+        <h1>🧠 Memória Inclusiva</h1>
+
+        <p class="descricao">
+
+            Aprender é para todos.
+
+            Escolha um perfil para começar.
+
+        </p>
+
+        <div class="cards">
+
+            <div
+            class="card selecionado"
+            onclick="selecionarModo('normal', this)">
+
+                <div class="emoji">
+                    👶
+                </div>
+
+                <h3>Infantil</h3>
+
+                <p>
+                    Aprendizado divertido
+                </p>
+
+            </div>
+
+            <div
+            class="card"
+            onclick="selecionarModo('tea', this)">
+
+                <div class="emoji">
+                    🧩
+                </div>
+
+                <h3>TEA</h3>
+
+                <p>
+                    Menos estímulos visuais
+                </p>
+
+            </div>
+
+            <div
+            class="card"
+            onclick="selecionarModo('idoso', this)">
+
+                <div class="emoji">
+                    👴
+                </div>
+
+                <h3>Idoso</h3>
+
+                <p>
+                    Letras maiores
+                </p>
+
+            </div>
+
+            <div
+            class="card"
+            onclick="selecionarModo('motora', this)">
+
+                <div class="emoji">
+                    ♿
+                </div>
+
+                <h3>Motora</h3>
+
+                <p>
+                    Botões maiores
+                </p>
+
+            </div>
+
+        </div>
+
+        <button onclick="iniciarJogo()">
+            🚀 Começar Jogo
+        </button>
+
+        <button onclick="alternarTema()">
+            🌙 Tema Escuro
+        </button>
+
+        <p id="boasVindas"></p>
+
+    </div>
+
+    <!-- ÁREA DO JOGO -->
+
+    <div class="info">
+
+        <p>
+
+            🎯 Jogadas:
+            <span id="jogadas">
+                0
+            </span>
+
+        </p>
+
+        <p>
+
+            ⏱ Tempo:
+            <span id="tempo">
+                0
+            </span>s
+
+        </p>
+
+    </div>
+
+    <div
+    id="tabuleiro"
+    class="tabuleiro">
+
+    </div>
+
+    <div
+    id="vitoria"
+    class="vitoria">
+
+    </div>
+
+    <!-- RANKING -->
+
+    <div class="ranking">
+
+        <h2>
+
+            🏆 Ranking
+
+        </h2>
+
+        <ul id="ranking">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
